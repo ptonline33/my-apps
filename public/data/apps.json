@@ -2,6 +2,18 @@
   "updatedAt": "2026-12-05",
   "apps": [
     {
+      "id": "my-apps",
+      "name": "My Apps",
+      "icon": "🗂️",
+      "category": "Tools",
+      "description": "This catalog PWA — a single place to browse and open all my apps/projects.",
+      "github": "https://github.com/ptonline33/my-apps",
+      "vercel": "https://my-apps.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
       "id": "govee-lights-pwa",
       "name": "Govee Lights",
       "icon": "💡",
