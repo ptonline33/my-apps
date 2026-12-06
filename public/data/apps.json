@@ -44,7 +44,7 @@
       "category": "Reading / Spiritual",
       "description": "The Bhagavad Gita — read & listen PWA with story, history, philosophy, and per-section audiobooks.",
       "github": "https://github.com/ptonline33/gita-pwa",
-      "vercel": "https://gita-pwa.vercel.app",
+      "vercel": "https://gita-pwa-nine.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -56,10 +56,10 @@
       "category": "Reading / Spiritual",
       "description": "A warm AI companion in the voice of Ram Dass — PWA with chat and reflections.",
       "github": "https://github.com/ptonline33/ram-dass-app",
-      "vercel": "https://ram-dass-app.vercel.app",
+      "vercel": "",
       "local": "",
       "stack": "PWA + Vercel + Supabase",
-      "status": "live"
+      "status": "in-progress"
     },
     {
       "id": "kripalu-pwa",
@@ -104,7 +104,7 @@
       "category": "Reading / Spiritual",
       "description": "Read and listen together — EPUB books with full human-narrated audiobook.",
       "github": "https://github.com/ptonline33/readalong",
-      "vercel": "https://readalong.vercel.app",
+      "vercel": "https://readalong-virid.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -128,7 +128,7 @@
       "category": "Tools",
       "description": "A reading/notes app for capturing thoughts in the margins.",
       "github": "",
-      "vercel": "https://marginalia.vercel.app",
+      "vercel": "https://marginalia-livid-two.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -140,7 +140,7 @@
       "category": "Tools",
       "description": "Simple notes PWA.",
       "github": "https://github.com/ptonline33/notes-app",
-      "vercel": "https://notes-app.vercel.app",
+      "vercel": "https://notes-app-kohl-six.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -152,7 +152,7 @@
       "category": "Tools",
       "description": "Aetheria-themed offline-first expense tracker PWA (localStorage now, Supabase-ready).",
       "github": "https://github.com/ptonline33/expense-tracker",
-      "vercel": "https://expense-tracker.vercel.app",
+      "vercel": "https://expense-tracker-ten-alpha-40.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -188,7 +188,7 @@
       "category": "Media",
       "description": "Two hand-picked videos twice a week — full matches and long-form essays.",
       "github": "https://github.com/ptonline33/offtube",
-      "vercel": "https://offtube.vercel.app",
+      "vercel": "https://offtube-gamma.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -200,7 +200,7 @@
       "category": "Media",
       "description": "Watch videos together.",
       "github": "https://github.com/ptonline33/watch-together",
-      "vercel": "https://watch-together.vercel.app",
+      "vercel": "https://watch-together-bay.vercel.app",
       "local": "",
       "stack": "Web app",
       "status": "live"
@@ -212,7 +212,7 @@
       "category": "Media / Fun",
       "description": "Quest Scout app.",
       "github": "https://github.com/ptonline33/quest-scout",
-      "vercel": "https://quest-scout.vercel.app",
+      "vercel": "https://quest-scout-lac.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -224,7 +224,7 @@
       "category": "Games",
       "description": "Pocket Kings — poker-themed game/app.",
       "github": "https://github.com/ptonline33/pocket-kings",
-      "vercel": "https://pocket-kings.vercel.app",
+      "vercel": "https://pocket-kings-flax.vercel.app",
       "local": "",
       "stack": "Web app",
       "status": "live"
@@ -272,10 +272,10 @@
       "category": "Learning",
       "description": "IT Support Academy learning app.",
       "github": "",
-      "vercel": "",
+      "vercel": "https://it-support-academy.vercel.app",
       "local": "",
       "stack": "PWA",
-      "status": "in-progress"
+      "status": "live"
     },
     {
       "id": "service-desk-academy",
@@ -296,10 +296,10 @@
       "category": "Learning",
       "description": "A plain-English PWA that teaches Hindi from scratch.",
       "github": "",
-      "vercel": "https://simply-hindi.vercel.app",
+      "vercel": "",
       "local": "",
       "stack": "PWA",
-      "status": "live"
+      "status": "in-progress"
     },
     {
       "id": "cloudtorrent",
@@ -335,6 +335,90 @@
       "vercel": "https://tre-app-cloud.vercel.app",
       "local": "",
       "stack": "Web app",
+      "status": "live"
+    },
+    {
+      "id": "deskready",
+      "name": "DeskReady",
+      "icon": "🧑‍💻",
+      "category": "Learning",
+      "description": "Practice the desk. Land the job. Hands-on exercises for application support: troubleshooting, SQL, tickets, Linux, logs, and interviews.",
+      "github": "",
+      "vercel": "https://deskready-neon.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "qaready",
+      "name": "QAReady",
+      "icon": "🧪",
+      "category": "Learning",
+      "description": "Service Desk → Software QA Analyst roadmap: courses, lessons, exercises, quizzes, portfolio projects, and interview prep.",
+      "github": "",
+      "vercel": "https://qaready.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "learnloop",
+      "name": "Learnloop",
+      "icon": "🔁",
+      "category": "Learning",
+      "description": "Learn by doing. Short lessons with hands-on exercises: Markdown, networking, SQL, neuroscience, and more.",
+      "github": "",
+      "vercel": "https://learnloop-ruby-mu.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "video-labs-pwa",
+      "name": "VideoLabs",
+      "icon": "🎥",
+      "category": "Tools",
+      "description": "Paste a YouTube tutorial and generate hands-on labs, flashcards and simulations from the material.",
+      "github": "",
+      "vercel": "https://video-labs-pwa.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "stacknote",
+      "name": "StackNote",
+      "icon": "🗒️",
+      "category": "Tools",
+      "description": "Build ServiceNow work notes, KB references and email replies in seconds, then copy them with one click.",
+      "github": "",
+      "vercel": "https://stacknote-kappa.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave Generator",
+      "icon": "🌆",
+      "category": "Media / Fun",
+      "description": "Generate endless synthwave tracks and neon sunset scenes. Runs entirely offline in your browser.",
+      "github": "",
+      "vercel": "https://synthwave-nu.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "commonplace",
+      "name": "Commonplace",
+      "icon": "📰",
+      "category": "Reading / Spiritual",
+      "description": "Essays, field guides and notes from the GTA and beyond. A general journal that works offline.",
+      "github": "",
+      "vercel": "https://chalk-and-cue.vercel.app",
+      "local": "",
+      "stack": "PWA",
       "status": "live"
     }
   ]
