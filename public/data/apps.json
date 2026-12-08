@@ -139,12 +139,12 @@
       "name": "House Inventory",
       "icon": "🏡",
       "category": "Tools",
-      "description": "Track household purchases and usage to see how long items last and how prices change.",
+      "description": "Track household items and inventory.",
       "github": "",
-      "vercel": "https://house-inventory.vercel.app",
+      "vercel": "",
       "local": "",
-      "stack": "Next.js PWA",
-      "status": "live"
+      "stack": "PWA",
+      "status": "in-progress"
     },
     {
       "id": "top-playlists",

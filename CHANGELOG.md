@@ -8,9 +8,11 @@
 actual live apps. TRE App now has its live URL and GitHub repo, and the
 duplicate "TRE App Cloud" entry was merged into it. Simply Hindi was removed.
 Pocket Kings is a pool match library, not a poker game, so its description and
-icon were corrected. House Inventory now links to its live Vercel deployment
-and has an accurate description. Marginalia was corrected to a books-and-movies
-library and moved to the Media category.
+icon were corrected. House Inventory's Vercel link was removed because
+`house-inventory.vercel.app` belongs to an unrelated project and no House
+Inventory deployment exists in the account, so it stays in progress with no
+link. Marginalia was corrected to a books-and-movies library and moved to the
+Media category.
 
 **Files:** `public/data/apps.json`, `CHANGELOG.md`.
 
