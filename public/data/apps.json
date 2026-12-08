@@ -102,8 +102,8 @@
       "id": "marginalia",
       "name": "Marginalia",
       "icon": "✍️",
-      "category": "Tools",
-      "description": "A reading/notes app for capturing thoughts in the margins.",
+      "category": "Media",
+      "description": "A personal library of books you've read and movies that stayed with you.",
       "github": "",
       "vercel": "https://marginalia-livid-two.vercel.app",
       "local": "",
@@ -139,12 +139,12 @@
       "name": "House Inventory",
       "icon": "🏡",
       "category": "Tools",
-      "description": "Track household items and inventory.",
+      "description": "Track household purchases and usage to see how long items last and how prices change.",
       "github": "",
-      "vercel": "",
+      "vercel": "https://house-inventory.vercel.app",
       "local": "",
-      "stack": "PWA",
-      "status": "in-progress"
+      "stack": "Next.js PWA",
+      "status": "live"
     },
     {
       "id": "top-playlists",
@@ -197,13 +197,13 @@
     {
       "id": "pocket-kings",
       "name": "Pocket Kings",
-      "icon": "♠️",
+      "icon": "🎱",
       "category": "Games",
-      "description": "Pocket Kings — poker-themed game/app.",
+      "description": "Fifty full 9-ball & 10-ball pool matches with Gorst, Van Boening and Reyes, ready to watch.",
       "github": "https://github.com/ptonline33/pocket-kings",
       "vercel": "https://pocket-kings-flax.vercel.app",
       "local": "",
-      "stack": "Web app",
+      "stack": "Next.js PWA",
       "status": "live"
     },
     {
@@ -243,39 +243,15 @@
       "status": "live"
     },
     {
-      "id": "simply-hindi",
-      "name": "Simply Hindi",
-      "icon": "🇮🇳",
-      "category": "Learning",
-      "description": "A plain-English PWA that teaches Hindi from scratch.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "PWA",
-      "status": "in-progress"
-    },
-    {
       "id": "tre-app",
       "name": "TRE App",
       "icon": "🧘",
       "category": "Health",
-      "description": "TRE (Tension & Trauma Releasing Exercises) app.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "Web app",
-      "status": "in-progress"
-    },
-    {
-      "id": "tre-app-cloud",
-      "name": "TRE App Cloud",
-      "icon": "☁️",
-      "category": "Health",
-      "description": "TRE app (cloud version).",
+      "description": "Guided TRE, meditation and Qi Gong with a journal and gentle progress stats.",
       "github": "https://github.com/ptonline33/tre-app-cloud",
       "vercel": "https://tre-app-cloud.vercel.app",
       "local": "",
-      "stack": "Web app",
+      "stack": "PWA + Supabase",
       "status": "live"
     },
     {

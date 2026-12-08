@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-08 — Catalog corrections
+
+**Project:** `my-apps`
+
+**What changed (plain English):** Fixed several catalog entries against the
+actual live apps. TRE App now has its live URL and GitHub repo, and the
+duplicate "TRE App Cloud" entry was merged into it. Simply Hindi was removed.
+Pocket Kings is a pool match library, not a poker game, so its description and
+icon were corrected. House Inventory now links to its live Vercel deployment
+and has an accurate description. Marginalia was corrected to a books-and-movies
+library and moved to the Media category.
+
+**Files:** `public/data/apps.json`, `CHANGELOG.md`.
+
 ## 2026-12-08 — Vibrant refresh, pins, and catalog cleanup
 
 **Project:** `my-apps`
