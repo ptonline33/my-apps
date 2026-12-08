@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05",
+  "updatedAt": "2026-12-08",
   "apps": [
     {
       "id": "my-apps",
@@ -11,6 +11,19 @@
       "vercel": "https://my-apps-two-taupe.vercel.app",
       "local": "",
       "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "torrent-box",
+      "name": "Torrent Box",
+      "icon": "🧲",
+      "category": "Tools",
+      "description": "Add a magnet or .torrent, download on the server, then grab one file or a whole multi-file torrent as a single ZIP over HTTPS.",
+      "github": "",
+      "vercel": "",
+      "web": "https://promo-oxygen-comp-migration.trycloudflare.com/",
+      "local": "",
+      "stack": "PWA + Python",
       "status": "live"
     },
     {
@@ -50,30 +63,6 @@
       "status": "live"
     },
     {
-      "id": "ram-dass-app",
-      "name": "Ram Dass App",
-      "icon": "🌸",
-      "category": "Reading / Spiritual",
-      "description": "A warm AI companion in the voice of Ram Dass — PWA with chat and reflections.",
-      "github": "https://github.com/ptonline33/ram-dass-app",
-      "vercel": "",
-      "local": "",
-      "stack": "PWA + Vercel + Supabase",
-      "status": "in-progress"
-    },
-    {
-      "id": "kripalu-pwa",
-      "name": "Kripalu PWA",
-      "icon": "🙏",
-      "category": "Reading / Spiritual",
-      "description": "जगद्गुरु श्री कृपालु जी महाराज की मुख्य शिक्षाएँ — पढ़ें, सुनें, वीडियो, डायरी, नाम-जप माला.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "PWA",
-      "status": "in-progress"
-    },
-    {
       "id": "new-testament-pwa",
       "name": "New Testament PWA",
       "icon": "✝️",
@@ -105,18 +94,6 @@
       "description": "Read and listen together — EPUB books with full human-narrated audiobook.",
       "github": "https://github.com/ptonline33/readalong",
       "vercel": "https://readalong-virid.vercel.app",
-      "local": "",
-      "stack": "PWA",
-      "status": "live"
-    },
-    {
-      "id": "folio",
-      "name": "Folio",
-      "icon": "📚",
-      "category": "Reading / Spiritual",
-      "description": "Omarchy-themed PWA library for ebook + audiobook combos. Read and listen offline; add your own.",
-      "github": "",
-      "vercel": "https://folio.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
@@ -242,18 +219,6 @@
       "status": "live"
     },
     {
-      "id": "break-and-run",
-      "name": "Break & Run",
-      "icon": "🎱",
-      "category": "Games",
-      "description": "Break & Run — US Open Pool Championship 2026.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "Web app",
-      "status": "in-progress"
-    },
-    {
       "id": "az900-app",
       "name": "AZ-900 Study Guide",
       "icon": "☁️",
@@ -278,35 +243,11 @@
       "status": "live"
     },
     {
-      "id": "service-desk-academy",
-      "name": "Service Desk Academy",
-      "icon": "🎧",
-      "category": "Learning",
-      "description": "Service Desk Academy learning app.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "PWA",
-      "status": "in-progress"
-    },
-    {
       "id": "simply-hindi",
       "name": "Simply Hindi",
       "icon": "🇮🇳",
       "category": "Learning",
       "description": "A plain-English PWA that teaches Hindi from scratch.",
-      "github": "",
-      "vercel": "",
-      "local": "",
-      "stack": "PWA",
-      "status": "in-progress"
-    },
-    {
-      "id": "cloudtorrent",
-      "name": "CloudTorrent",
-      "icon": "🌩️",
-      "category": "Tools",
-      "description": "PWA to download torrents in the cloud, then stream or download files to your device.",
       "github": "",
       "vercel": "",
       "local": "",

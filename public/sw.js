@@ -1,4 +1,4 @@
-const VERSION = 'my-apps-v3';
+const VERSION = 'my-apps-v4';
 const SHELL = VERSION + '-shell';
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icons/icon.svg','./data/apps.json'];
 
@@ -14,13 +14,14 @@ self.addEventListener('fetch', e => {
   const req = e.request;
   const url = new URL(req.url);
   if (url.origin !== location.origin || req.method !== 'GET') return;
-  // network-first for the data file so updates show up
+  // network-first for the data file so catalog edits show up immediately
   if (url.pathname.endsWith('/data/apps.json')) {
     e.respondWith(fetch(req).then(res => { const copy = res.clone(); caches.open(SHELL).then(c => c.put(req, copy)); return res; }).catch(() => caches.match(req)));
     return;
   }
-  e.respondWith(caches.match(req).then(hit => hit || fetch(req).then(res => {
+  // network-first for the shell too, falling back to cache when offline
+  e.respondWith(fetch(req).then(res => {
     if (res && res.status === 200) { const copy = res.clone(); caches.open(SHELL).then(c => c.put(req, copy)); }
     return res;
-  }).catch(() => caches.match('./index.html'))));
+  }).catch(() => caches.match(req).then(hit => hit || caches.match('./index.html'))));
 });
