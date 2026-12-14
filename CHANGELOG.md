@@ -1,5 +1,27 @@
 # Changelog
 
+## 2026-12-13 — Add Readalong Calm
+
+**Project:** `my-apps`
+
+**What changed (plain English):** Added the new **Readalong Calm** app to the
+catalog, right after Readalong. It is a calmer read-and-listen PWA featuring
+metta, a ten-minute guided loving-kindness meditation, the Gratitude book, and
+a TMJ guide.
+
+**Technical:**
+- Added `readalong-calm` entry to `public/data/apps.json` (29 apps total);
+  bumped `updatedAt` to `2026-12-13`.
+- App points to `https://github.com/ptonline33/readalong-calm` and
+  `https://readalong-calm.vercel.app`; icon 🧘; category
+  `Reading / Spiritual`; stack `PWA`; status `live`.
+- Bumped service worker cache version `my-apps-v4` → `my-apps-v5` in
+  `public/sw.js` so clients refresh the catalog.
+
+**Verification:** JSON parsed successfully and the entry sits at index 8
+(directly after `readalong`); diff is limited to the new entry, `updatedAt`,
+and the cache version.
+
 ## 2026-12-08 — Catalog corrections
 
 **Project:** `my-apps`

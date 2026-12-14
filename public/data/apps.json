@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08",
+  "updatedAt": "2026-12-13",
   "apps": [
     {
       "id": "my-apps",
@@ -94,6 +94,18 @@
       "description": "Read and listen together — EPUB books with full human-narrated audiobook.",
       "github": "https://github.com/ptonline33/readalong",
       "vercel": "https://readalong-virid.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
+      "id": "readalong-calm",
+      "name": "Readalong Calm",
+      "icon": "🧘",
+      "category": "Reading / Spiritual",
+      "description": "A calmer read-and-listen library — metta, a ten-minute guided loving-kindness meditation, gratitude, and a TMJ guide, with synced narration and offline listening.",
+      "github": "https://github.com/ptonline33/readalong-calm",
+      "vercel": "https://readalong-calm.vercel.app",
       "local": "",
       "stack": "PWA",
       "status": "live"
