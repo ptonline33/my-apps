@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026-12-18 — Remove Readalong Calm
+
+**Project:** `my-apps` (also removed `readalong-calm` project)
+
+**What changed (plain English):** Removed the Readalong Calm app from the
+catalog. The Readalong Calm GitHub repo and Vercel project were deleted, and
+the local `~/Projects/readalong-calm` folder was removed at the user's request.
+
+**Technical:**
+- Removed `readalong-calm` entry from `public/data/apps.json` (29 -> 28 apps);
+  set `updatedAt` to `2026-12-18`.
+- Bumped service worker cache version `my-apps-v5` → `my-apps-v6` in
+  `public/sw.js` so clients refresh the catalog.
+- Vercel project `readalong-calm` deleted via `vercel project remove`.
+- GitHub repo `ptonline33/readalong-calm` deletion requested but `gh` auth on
+  this machine is invalid (needs re-auth) — see verification.
+
+**Verification:** `apps.json` parses and no longer contains `readalong-calm`;
+`vercel projects ls` no longer lists `readalong-calm`. Local folder removed.
+GitHub deletion pending re-auth.
+
 ## 2026-12-13 — Add Readalong Calm
 
 **Project:** `my-apps`

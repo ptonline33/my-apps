@@ -1,4 +1,4 @@
-const VERSION = 'my-apps-v5';
+const VERSION = 'my-apps-v6';
 const SHELL = VERSION + '-shell';
 const ASSETS = ['./','./index.html','./styles.css','./app.js','./manifest.webmanifest','./icons/icon.svg','./data/apps.json'];
 
