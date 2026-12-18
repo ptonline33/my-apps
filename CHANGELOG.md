@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-18 — Add Linux Path Trainer to catalog
+
+**Project:** `my-apps` (catalog entry for `linux-path-trainer`)
+
+**What changed (plain English):** Added **Linux Path Trainer** to the My Apps catalog. It's a local PWA/companion that provides hands-on Linux terminal and Application Support (Operations) exercises to follow along with linux-path.com, tailored to this Omarchy/Arch machine.
+
+**Technical:**
+- Added `linux-path-trainer` entry to `public/data/apps.json` (Learning, PWA, in progress, local `file:///home/ptalwar/Projects/linux-path-trainer/public/index.html`); set `updatedAt` to `2026-12-18`.
+- Bumped service worker cache version `my-apps-v6` → `my-apps-v7` in `public/sw.js`.
+
+**Verification:** `apps.json` parses; local PWA assets for `linux-path-trainer` served with HTTP 200 (`index.html`, `data/exercises.json`, `sw.js`, `manifest.webmanifest`).
+
+
 ## 2026-12-18 — Remove Readalong Calm
 
 **Project:** `my-apps` (also removed `readalong-calm` project)

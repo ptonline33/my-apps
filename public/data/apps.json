@@ -14,6 +14,18 @@
       "status": "live"
     },
     {
+      "id": "linux-path-trainer",
+      "name": "Linux Path Trainer",
+      "icon": "🐧",
+      "category": "Learning",
+      "description": "Hands-on Linux terminal exercises to follow along with linux-path.com — built for app support (operations) readiness.",
+      "github": "",
+      "vercel": "",
+      "local": "file:///home/ptalwar/Projects/linux-path-trainer/public/index.html",
+      "stack": "PWA",
+      "status": "in progress"
+    },
+    {
       "id": "torrent-box",
       "name": "Torrent Box",
       "icon": "🧲",
