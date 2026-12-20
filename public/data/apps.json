@@ -63,6 +63,18 @@
       "status": "live"
     },
     {
+      "id": "gnostic-jesus-pwa",
+      "name": "The Gnostic Jesus",
+      "icon": "✦",
+      "category": "Reading / Spiritual",
+      "description": "Educational read-and-reflect PWA on Jesus in the canonical gospels and Gnostic texts — labeled summaries, journal prompts, and notes.",
+      "github": "https://github.com/ptonline33/gnostic-jesus-pwa",
+      "vercel": "https://gnostic-jesus-pwa.vercel.app",
+      "local": "",
+      "stack": "PWA",
+      "status": "live"
+    },
+    {
       "id": "gita-pwa",
       "name": "Gita PWA",
       "icon": "🕉️",

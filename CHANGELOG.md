@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026-12-19 — Add The Gnostic Jesus to catalog
+
+**Project:** `my-apps` (catalog entry for `gnostic-jesus-pwa`)
+
+**What changed (plain English):** Added the new Gnostic Jesus reading PWA to the catalog so it can be opened from My Apps. It links to the live Vercel app and its GitHub repo.
+
+### Technical details
+- Added `gnostic-jesus-pwa` entry to `public/data/apps.json` (Reading / Spiritual, PWA, live, Vercel URL `https://gnostic-jesus-pwa.vercel.app`, GitHub `ptonline33/gnostic-jesus-pwa`).
+- Bumped service worker cache version `my-apps-v8` → `my-apps-v9` in `public/sw.js`.
+
+### Verification
+- `python3 -m json.tool public/data/apps.json` passed; confirmed the new entry has the Vercel URL.
+- Fetched `https://gnostic-jesus-pwa.vercel.app/` and `data.json`: app shell serves and content has 7 sections / 21 original chapters.
+
 ## 2026-12-19 — Point Linux Path Trainer catalog entry at Vercel
 
 **Project:** `my-apps` (catalog entry for `linux-path-trainer`)
