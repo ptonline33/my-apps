@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "apps": [
     {
       "id": "my-apps",
@@ -19,11 +19,11 @@
       "icon": "🐧",
       "category": "Learning",
       "description": "Hands-on Linux terminal exercises to follow along with linux-path.com — built for app support (operations) readiness.",
-      "github": "",
-      "vercel": "",
-      "local": "file:///home/ptalwar/Projects/linux-path-trainer/public/index.html",
+      "github": "https://github.com/ptonline33/linux-path-trainer",
+      "vercel": "https://linux-path-trainer.vercel.app",
+      "local": "",
       "stack": "PWA",
-      "status": "in progress"
+      "status": "live"
     },
     {
       "id": "torrent-box",

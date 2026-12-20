@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026-12-19 — Point Linux Path Trainer catalog entry at Vercel
+
+**Project:** `my-apps` (catalog entry for `linux-path-trainer`)
+
+**What changed (plain English):** The Linux Path Trainer entry no longer opens a local file. It now links to the live Vercel app, shows its GitHub repo, and is marked live.
+
+### Technical details
+- Updated the `linux-path-trainer` entry in `public/data/apps.json`: `github` = `https://github.com/ptonline33/linux-path-trainer`, `vercel` = `https://linux-path-trainer.vercel.app`, cleared `local`, set `status` to `live`.
+- Set `updatedAt` to `2026-12-19`.
+- Bumped service worker cache version `my-apps-v7` → `my-apps-v8` in `public/sw.js`.
+
+### Verification
+- `python3 -m json.tool public/data/apps.json` passed; confirmed the entry has the Vercel URL and no local path.
+- Fetched `https://linux-path-trainer.vercel.app/` and confirmed it serves the deployed app.
+
 ## 2026-12-18 — Add Linux Path Trainer to catalog
 
 **Project:** `my-apps` (catalog entry for `linux-path-trainer`)
